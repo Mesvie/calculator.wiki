@@ -1,6 +1,7 @@
 ##계산기[if문]
 
-`package gsg;
+```
+package gsg;
 
 import java.util.Scanner;
 
@@ -41,4 +42,6 @@ Scanner s = new Scanner(System.in);
 		
 	}//End class
 
-}//End main`
+}//End main
+
+```
